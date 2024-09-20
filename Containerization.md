@@ -14,6 +14,7 @@ Containers can also be scaled up or down depending on the applications being run
 
 ## Docker
 ![Docker](https://github.com/dfianuale/IS373/blob/main/graphics/c2.png)
+
 Docker is a program for Windows, Linux, and Mac that allows users to create their own localized containers, which can then be used to
 develop, ship, and run applications. It is one of the most popular alongside Kubernetes.
 
