@@ -34,7 +34,8 @@ As a student or user, I want to read and learn from the Containerization page.
 - The page contains an image related to the content in the article, such as the structure of a container on a machine.
 
 ## 1.3 Epic 3: Virtualization + Criteria
-### 1.3.1 Story 1 + Criteria: As a student, I want each section of the article to be clearly labeled.
+### 1.3.1 Story 1 + Criteria: 
+As a student, I want each section of the article to be clearly labeled.
 - Every section of the article below the title should have its own H2 or H3 heading.
 - The title of the article should have an H1 heading (the largest one).
 
