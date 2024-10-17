@@ -62,7 +62,7 @@ As a student, I want to know if I am reading the correct page.
 ## Epic 6: WSL2 + Criteria
 ### 1.6.1 Story 1 + Criteria: 
 As a student, I want to be able to access the WSL2 page on the site.
-- The main index should have a link that leads to the Docker page.
+- The main index should have a link that leads to the WSL2 page.
 
 ### 1.6.2 Story 2 + Criteria: 
 As a student, I want to know if I am reading the WSL2 page.
